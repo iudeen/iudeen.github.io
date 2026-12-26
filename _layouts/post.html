@@ -1,0 +1,13 @@
+---
+layout: blog
+---
+<article>
+  <header class="post-head">
+    <a href="/blog/" class="post-back">← All posts</a>
+    <h1 class="s-title">{{ page.title | escape }}</h1>
+    <time class="post-date" datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>
+  </header>
+  <div class="prose">
+    {{ content }}
+  </div>
+</article>

@@ -1,0 +1,29 @@
+title: Irfanuddin Shafi Ahmed
+description: Notes on Enterprise AI, Industrial IoT, solution architecture and open-source Python.
+url: https://iudeen.com
+author:
+  name: Irfanuddin Shafi Ahmed
+timezone: Asia/Dubai
+permalink: /blog/:title/
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+feed:
+  path: /blog/feed.xml
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      image:
+        path: /assets/social-card.png
+        width: 1200
+        height: 630
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post

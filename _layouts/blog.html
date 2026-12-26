@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  {% seo %}
+  {% feed_meta %}
+
+  <!-- Prevent flash of wrong theme on load -->
+  <script>try { if (localStorage.getItem('theme') === 'light') document.documentElement.classList.add('light'); } catch (e) { }</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/blog.css">
+</head>
+
+<body>
+  <div id="progress"></div>
+
+  <nav id="nav">
+    <a href="/" class="nav-logo">iudeen<em>.com</em></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="/#about">About</a></li>
+      <li><a href="/#skills">Skills</a></li>
+      <li><a href="/#experience">Experience</a></li>
+      <li><a href="/#opensource">Open Source</a></li>
+      <li><a href="/#awards">Awards</a></li>
+      <li><a href="/blog/" class="current"{% if page.url == '/blog/' %} aria-current="page"{% endif %}>Blog</a></li>
+      <li><a href="/#contact" class="nav-cta">Contact</a></li>
+    </ul>
+    <button id="theme-toggle" class="theme-btn" aria-label="Toggle light/dark mode" title="Toggle theme">
+      <span class="theme-icon" id="theme-icon">☀️</span>
+    </button>
+    <button class="hamburger" id="hbg" aria-label="Toggle navigation">☰</button>
+  </nav>
+
+  <main class="blog">
+    {{ content }}
+  </main>
+
+  <footer>
+    <p>Designed &amp; built by <a href="https://github.com/iudeen">Irfanuddin Shafi Ahmed</a> &nbsp;·&nbsp; Abu Dhabi,
+      UAE &nbsp;·&nbsp; 2026</p>
+  </footer>
+
+  <script src="/assets/site.js"></script>
+</body>
+
+</html>
