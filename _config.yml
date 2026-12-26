@@ -6,6 +6,11 @@ author:
 timezone: Asia/Dubai
 permalink: /blog/:title/
 
+exclude:
+  - README.md
+  - AGENTS.md
+  - CLAUDE.md
+
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
